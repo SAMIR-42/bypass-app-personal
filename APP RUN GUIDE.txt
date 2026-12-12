@@ -1,0 +1,38 @@
+Short checklist — settings to ensure on the 
+target PC before running the published app,
+
+1.Run the actual published EXE from a local, fully‑downloaded folder
+•Copy the app to a normal local folder 
+(e.g., C:\Temp or %LOCALAPPDATA%\YourApp) 
+— do NOT run it from a 
+OneDrive placeholder or cloud‑on‑demand location.
+
+•If you must use OneDrive, right‑click the file 
+→ “Always keep on this device” 
+so the file is fully local.
+
+2.Unblock the file
+•Right‑click the EXE → Properties → if there is an “Unblock” 
+checkbox, check it and Apply.
+
+IMPORTANT : 
+•Temporarily disable window firewall
+5.System clock & timezone
+•Sync the system clock 
+(Settings → Time & Language → Sync now).
+----------------------------------------------------
+
+ Introducing ByPass: a private,  AI desktop assistant I built
+
+I've build an desktop app that called ByPass, remains completely invisible to the interviewer during entire screen sharing—regardless of the meeting platform used, such as Google Meet, Teams, Zoom, or any other app. Furthermore, this app will not be captured in screenshots or screen recordings.
+
+Real-Time Voice Question Assistance : The voice assistance feature works by capturing only the interviewer's spoken questions and sending them to the AI, which provides answers within milliseconds; notably, this feature does not capture your own voice—only that of the interviewer.
+
+
+Automatic Copy-to-AI :  feature works like this if you simply copy any text or question on your PC, it is automatically sent to the AI ​​chat section, and the answer is provided within milliseconds. You don't need to type the question manually or press a send button; all you have to do is copy it.
+
+Mobile-to-PC Question Transfer : You can connect this app to your mobile simply by opening a URL in your mobile browser; if you type and send a question from your mobile, it reaches the app in milliseconds, and you receive the answer just as quickly. You don't need to download any separate app; both your mobile and laptop just need to be on the same Wi-Fi network.
+
+Custom Script & Text Panel : You can paste a script here beforehand—for instance, if you need to read something or have pre-written answers to certain questions—and then simply read from it while speaking.
+
+Your Own AI API Keys : In this app, you will need to use your own personal API key to receive answers.
